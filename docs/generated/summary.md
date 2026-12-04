@@ -1,5 +1,9 @@
 # Commit summaries
 
+## fix: bypass caching for the public service worker
+
+- Prevent browser and Cloudflare caches from holding the service worker script between deployments. Keep immutable caching for the generated, fingerprinted assets.
+
 ## chore: package Focus Planner for Z4
 
 - Use Focus Planner consistently for the web, PWA, and Android display names.
