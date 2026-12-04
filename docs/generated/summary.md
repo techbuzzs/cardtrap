@@ -1,0 +1,10 @@
+# Commit summaries
+
+## feat: build the standalone 004044 app chassis
+
+- Set up Vite, React, TypeScript, Tailwind, auto-updating PWA assets, and a Capacitor Android skeleton.
+- Build a working focus planner that demonstrates telemetry, synthesized sound, persistent storage, and JSON backup and restore.
+- Add reusable theme, shell, registry, related-tool, footer, support, and privacy components.
+- Document static hosting and Android setup, provide a registry entry example, and add a manual GitHub Pages workflow.
+- Verified source-map-free root and subpath builds, the browser's JSON round trip, offline calculation after stopping the preview server, and Capacitor Android scaffolding and sync. The Android package ID uses a letter-led segment so Capacitor accepts it.
+- Scoped patched transitive dependencies to Capacitor CLI and Workbox. Verified npm audit reported zero vulnerabilities.
