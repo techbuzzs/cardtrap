@@ -59,12 +59,15 @@ Replace the example ID, slug, names, and URLs with the app's values. The hub sup
 | Cloudflare Pages | Build with `npm run build`, publish `dist`, and use base `/` for a custom domain. |
 | Vercel | Import as Vite, run `npm run build`, and publish `dist`. |
 | GitHub Pages | Select GitHub Actions as the Pages source and run the included manual deployment workflow. It uses the Pages project base path. |
+| Z4 | Build with `docker compose up -d --build`. The static container joins `setup_proxy_net` as `focus-planner-web`. |
+
+The demo's Z4 virtual host is in `deploy/nginx-z4.conf`. Its Cloudflare Tunnel route forwards `focus-planner.004044.xyz` to `http://nginx-proxy:80`. For another app on that tunnel, give its container a distinct network alias and update the virtual host.
 
 Load the built site once over HTTPS or localhost to install the service worker before going offline. The cached app shell uses local theme tokens and keeps the calculator and backups available. The registry, analytics, and support destinations use the network.
 
 ## Wrap for Android
 
-Install the Android SDK and Android Studio required by Capacitor 8. The starter uses `xyz.apps004044.starter` because every package ID segment must start with a letter. Set a unique package ID and display name in `capacitor.config.ts`, then run the following with `VITE_BASE_PATH` unset.
+Install the Android SDK and Android Studio required by Capacitor 8. The starter uses `xyz.apps004044.starter` because every package ID segment must start with a letter. Set a unique package ID in `capacitor.config.ts`. The Android display name comes from `src/lib/appConfig.ts`. Run the following with `VITE_BASE_PATH` unset.
 
 ```sh
 npm install @capacitor/android@^8

@@ -1,5 +1,11 @@
 # Commit summaries
 
+## chore: package Focus Planner for Z4
+
+- Use Focus Planner consistently for the web, PWA, and Android display names.
+- Package the static build with Nginx and add the Focus Planner virtual host for the shared Cloudflare Tunnel.
+- Verify the Android config resolves the same name, and check the production build, manifest, and service worker.
+
 ## feat: build the standalone 004044 app chassis
 
 - Set up Vite, React, TypeScript, Tailwind, auto-updating PWA assets, and a Capacitor Android skeleton.

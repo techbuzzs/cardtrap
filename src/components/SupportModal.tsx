@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { Heart, QrCode, X } from "lucide-react";
+import { APP_CONFIG } from "../lib/appConfig";
 import { httpsUrl } from "../lib/registry";
 
 export function Modal({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
@@ -35,11 +36,11 @@ export default function SupportModal({ onClose }: { onClose: () => void }) {
   const qr = qrUrl(import.meta.env.VITE_UPI_QR_URL);
   const international = httpsUrl(import.meta.env.VITE_SUPPORT_URL);
   const paymentLink = upiId && /^[\w.-]+@[\w.-]+$/.test(upiId)
-    ? "upi://pay?" + new URLSearchParams({ pa: upiId, pn: "004044" }).toString()
+    ? "upi://pay?" + new URLSearchParams({ pa: upiId, pn: APP_CONFIG.APP_NAME }).toString()
     : undefined;
 
   return (
-    <Modal title="Support 004044" onClose={onClose}>
+    <Modal title={"Support " + APP_CONFIG.APP_NAME} onClose={onClose}>
       <div className="support__tabs" role="group" aria-label="Support region">
         <button type="button" aria-pressed={region === "india"} onClick={() => setRegion("india")}>India · UPI</button>
         <button type="button" aria-pressed={region === "international"} onClick={() => setRegion("international")}>International</button>

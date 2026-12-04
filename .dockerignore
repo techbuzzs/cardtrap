@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+dist
+android
+docs
+.env*
+.pat
+secrets
+*.pem
+*.key
+*.log

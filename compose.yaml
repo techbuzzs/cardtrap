@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    networks:
+      proxy:
+        aliases:
+          - focus-planner-web
+
+networks:
+  proxy:
+    external: true
+    name: setup_proxy_net
