@@ -1,0 +1,21 @@
+{
+  "id": "85",
+  "slug": "cardtrap",
+  "name": "Credit Card Minimum-Due Trap Calc",
+  "tagline": "See how many years and lakhs of interest paying only the 5% credit card minimum due really costs.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://cardtrap.004044.xyz",
+  "secondaryUrl": "https://cardtrap.004044.xyz",
+  "related": [
+    "08",
+    "07",
+    "86"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
